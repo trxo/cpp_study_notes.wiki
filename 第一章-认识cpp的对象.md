@@ -1,1 +1,5 @@
-Welcome to the cpp_study_notes wiki!
+## 函数重载
+## 新的数据类型及注意事项
+## 动态分配内存
+## 引用
+## 对指针使用const限定符
